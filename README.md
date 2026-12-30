@@ -71,19 +71,20 @@ Databricks Jobs, Unity Catalog, Databricks Dashboards
 ## Screenshots
 
 ### Pipeline graph
-![Pipeline graph](screenshots/pipeline_graph.png)
+![Pipeline graph](pipeline_graph.png.png)
 
 ### Data quality rules
-![Data quality](screenshots/data_quality_rules.png)
+![Data quality](screenshot/data_quality_rules.png)
 
 ### Job run
-![Job run](screenshots/job_run.png)
+![Job run](job_run.png.png)
 
 ### Reconciliation
-![Reconciliation](screenshots/reconciliation.png)
+![Reconciliation](reconciliation.png.png)
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](dashboard.png.png)
+![Dashboard 2](dashboard_2.png.png)
 
 ### New data proof
-![New data proof](screenshots/new_data_proof.png)
+![New data proof](new_data_proof.png.png)
